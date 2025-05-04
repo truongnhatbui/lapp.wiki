@@ -14,6 +14,10 @@ Customer journey map for the consumer loan value stream
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Organize_around_value_F04.svg)
 
+Value Stream and ART Identification Workshop (VSAIW)
+
+![](https://api.appinium.com/player/scorm12/content/eb449636-63ce-4771-be90-cfcfd9b6aec1/00Dd0000000fJSpEAM/8bf480be-c74f-c367-af2b-e8ee31a1c1df/43af3861-6e54-4436-af66-a0643b602a27/scormcontent/assets/Organize_around_value_F13.svg)
+
 # Value Stream Definition Template
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/10/Organize_around_value_F05.svg)
